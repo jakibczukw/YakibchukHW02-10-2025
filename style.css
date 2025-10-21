@@ -1,0 +1,12 @@
+body {
+    background-color: #ffc3c3bd;
+}
+a {
+    color: rgb(18, 45, 45);
+    text-decoration: none;
+}
+
+.title {
+    color: blue;
+    size: 20px;
+}
